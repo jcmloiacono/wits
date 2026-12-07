@@ -4,7 +4,7 @@
 
 ## English
 
-A historical version of the World ITS website, presenting an IT services business focused on computing, telecommunications and security systems. The Spanish-language site includes company information, services, a portfolio, team information and contact forms.
+A historical version of the World ITS website, presenting an IT services business focused on computing, telecommunications and security systems. I developed the website in its entirety. The Spanish-language site includes company information, services, a portfolio, team information and contact forms.
 
 ### Technology and structure
 
@@ -31,7 +31,7 @@ This is a historical snapshot. External dependencies, form handling, contact inf
 
 ## Italiano
 
-Versione storica del sito di World ITS, dedicato a servizi informatici, telecomunicazioni e sistemi di sicurezza. Il sito in spagnolo presenta l'azienda, i servizi, il portfolio, il team e moduli di contatto.
+Versione storica del sito di World ITS, dedicato a servizi informatici, telecomunicazioni e sistemi di sicurezza. Ho sviluppato l'intero sito web. Il sito in spagnolo presenta l'azienda, i servizi, il portfolio, il team e moduli di contatto.
 
 Il repository contiene HTML, CSS e JavaScript generati con Adobe Muse, immagini e script PHP per i moduli. `index.html` contiene la pagina principale; `css/`, `assets/`, `images/` e `scripts/` raccolgono stili, risorse e codice.
 
@@ -47,7 +47,7 @@ Questa versione storica richiede una verifica di dipendenze esterne, moduli, con
 
 ## Español
 
-Versión histórica del sitio de World ITS, dedicado a servicios informáticos, telecomunicaciones y sistemas de seguridad. El sitio presenta la empresa, sus servicios, el portafolio, el equipo y formularios de contacto.
+Versión histórica del sitio de World ITS, dedicado a servicios informáticos, telecomunicaciones y sistemas de seguridad. Desarrollé el sitio web completo. El sitio presenta la empresa, sus servicios, el portafolio, el equipo y formularios de contacto.
 
 El repositorio contiene HTML, CSS y JavaScript generados con Adobe Muse, imágenes y scripts PHP para los formularios. `index.html` contiene la página principal; `css/`, `assets/`, `images/` y `scripts/` reúnen los estilos, recursos y código.
 
